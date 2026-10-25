@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "344060624357",
+    "firebase_url": "https://madl-3286f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "madl-3286f",
+    "storage_bucket": "madl-3286f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344060624357:android:21cffd1d0769f13d11030c",
+        "android_client_info": {
+          "package_name": "com.example.firebase_lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrg01tPiV13ri_2oNn6FBBjeKNf1tKLv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
